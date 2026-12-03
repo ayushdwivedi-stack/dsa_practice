@@ -100,6 +100,7 @@ LeetCode/
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2057-smallest-index-with-equal-value) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -181,6 +182,7 @@ LeetCode/
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2129-capitalize-the-title) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
@@ -405,4 +407,5 @@ LeetCode/
 |  |
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
