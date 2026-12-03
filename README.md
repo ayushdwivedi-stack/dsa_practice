@@ -102,6 +102,7 @@ LeetCode/
 | [2057-smallest-index-with-equal-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2057-smallest-index-with-equal-value) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -180,6 +181,7 @@ LeetCode/
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2129-capitalize-the-title) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
