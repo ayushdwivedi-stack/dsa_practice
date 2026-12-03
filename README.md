@@ -97,6 +97,7 @@ LeetCode/
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2057-smallest-index-with-equal-value) |
@@ -179,6 +180,7 @@ LeetCode/
 | [1556-thousand-separator](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1556-thousand-separator) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2129-capitalize-the-title) |
@@ -262,6 +264,7 @@ LeetCode/
 | [1089-duplicate-zeros](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
 ## Greedy
