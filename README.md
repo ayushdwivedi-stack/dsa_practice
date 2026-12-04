@@ -146,6 +146,7 @@ LeetCode/
 | [2235-add-two-integers](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3360-stone-removal-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3560-find-minimum-log-transportation-cost](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3560-find-minimum-log-transportation-cost) |
