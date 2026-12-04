@@ -151,6 +151,7 @@ LeetCode/
 | [3560-find-minimum-log-transportation-cost](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3560-find-minimum-log-transportation-cost) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Binary Search
 |  |
@@ -197,6 +198,7 @@ LeetCode/
 | [3498-reverse-degree-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -210,6 +212,7 @@ LeetCode/
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
