@@ -106,6 +106,7 @@ LeetCode/
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -210,6 +211,7 @@ LeetCode/
 | [1103-distribute-candies-to-people](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3360-stone-removal-game) |
@@ -230,6 +232,7 @@ LeetCode/
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -262,6 +265,7 @@ LeetCode/
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
@@ -287,6 +291,7 @@ LeetCode/
 | [0409-longest-palindrome](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0409-longest-palindrome) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -422,6 +427,7 @@ LeetCode/
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0506-relative-ranks) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 ## String Matching
 |  |
