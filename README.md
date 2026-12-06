@@ -106,6 +106,7 @@ LeetCode/
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2293-min-max-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2293-min-max-game) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
@@ -213,6 +214,7 @@ LeetCode/
 | [1103-distribute-candies-to-people](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2293-min-max-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2293-min-max-game) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
