@@ -195,6 +195,7 @@ LeetCode/
 | [2185-counting-words-with-a-given-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2278-percentage-of-letter-in-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2278-percentage-of-letter-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
