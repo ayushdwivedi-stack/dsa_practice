@@ -118,6 +118,7 @@ LeetCode/
 | [2956-find-common-elements-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
@@ -237,6 +238,7 @@ LeetCode/
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
@@ -250,6 +252,7 @@ LeetCode/
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1486-xor-operation-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Sorting
 |  |
 | ------- |
