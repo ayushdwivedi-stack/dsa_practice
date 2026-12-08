@@ -87,6 +87,7 @@ LeetCode/
 | [1051-height-checker](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1122-relative-sort-array) |
+| [1200-minimum-absolute-difference](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1200-minimum-absolute-difference) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1313-decompress-run-length-encoded-list](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1313-decompress-run-length-encoded-list) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -269,6 +270,7 @@ LeetCode/
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1051-height-checker](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1122-relative-sort-array) |
+| [1200-minimum-absolute-difference](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1200-minimum-absolute-difference) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
