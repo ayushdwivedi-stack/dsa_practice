@@ -71,6 +71,7 @@ LeetCode/
 | [0078-subsets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0090-subsets-ii) |
 | [0238-product-of-array-except-self](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0238-product-of-array-except-self) |
+| [0260-single-number-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -264,6 +265,7 @@ LeetCode/
 | ------- |
 | [0078-subsets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0090-subsets-ii) |
+| [0260-single-number-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0338-counting-bits) |
