@@ -5,24 +5,28 @@ public:
         unordered_map<char,int> mp;
 
         for(char ch : s)
-        {
             mp[ch]++;
-        }
-
-        vector<pair<int,char>> v;
-
-        for(auto it : mp)
-        {
-            v.push_back({it.second, it.first});
-        }
-
-        sort(v.rbegin(), v.rend());
 
         string ans = "";
 
-        for(auto it : v)
+        while(ans.size() < s.size())
         {
-            ans += string(it.first, it.second);
+            int maxi = 0;
+            char ch = ' ';
+
+            for(auto it : mp)
+            {
+                if(it.second > maxi)
+                {
+                    maxi = it.second;
+                    ch = it.first;
+                }
+            }
+
+            for(int i = 0; i < maxi; i++)
+                ans += ch;
+
+            mp[ch] = 0;
         }
 
         return ans;
