@@ -188,6 +188,7 @@ LeetCode/
 | [0409-longest-palindrome](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0434-number-of-segments-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0551-student-attendance-record-i) |
@@ -246,6 +247,7 @@ LeetCode/
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0409-longest-palindrome) |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0575-distribute-candies) |
 | [1122-relative-sort-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1122-relative-sort-array) |
@@ -283,6 +285,7 @@ LeetCode/
 | [0268-missing-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0414-third-maximum-number) |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0506-relative-ranks) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -340,6 +343,7 @@ LeetCode/
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0383-ransom-note) |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
@@ -462,6 +466,7 @@ LeetCode/
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0506-relative-ranks) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
@@ -478,4 +483,8 @@ LeetCode/
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0287-find-the-duplicate-number) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
