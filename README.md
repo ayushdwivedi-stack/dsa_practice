@@ -131,6 +131,7 @@ LeetCode/
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -267,6 +268,7 @@ LeetCode/
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
