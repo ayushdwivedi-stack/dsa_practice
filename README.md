@@ -108,6 +108,7 @@ LeetCode/
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2057-smallest-index-with-equal-value) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
@@ -236,6 +237,7 @@ LeetCode/
 | [0844-backspace-string-compare](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0844-backspace-string-compare) |
 | [1103-distribute-candies-to-people](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1518-water-bottles) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2293-min-max-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2295-replace-elements-in-an-array) |
@@ -323,6 +325,7 @@ LeetCode/
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
