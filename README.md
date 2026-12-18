@@ -163,6 +163,7 @@ LeetCode/
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2769-find-the-maximum-achievable-number) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
@@ -331,6 +332,7 @@ LeetCode/
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
+| [2396-strictly-palindromic-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2396-strictly-palindromic-number) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3884-first-matching-character-from-both-ends) |
@@ -370,6 +372,7 @@ LeetCode/
 | ------- |
 | [0292-nim-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1025-divisor-game) |
+| [2396-strictly-palindromic-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
 | ------- |
