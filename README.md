@@ -233,6 +233,7 @@ LeetCode/
 | [3340-check-balanced-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3340-check-balanced-string) |
 | [3456-find-special-substring-of-length-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3456-find-special-substring-of-length-k) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
@@ -281,6 +282,7 @@ LeetCode/
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3945-digit-frequency-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
