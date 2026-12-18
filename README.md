@@ -174,6 +174,7 @@ LeetCode/
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
+| [3945-digit-frequency-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3945-digit-frequency-score) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Binary Search
 |  |
@@ -274,6 +275,7 @@ LeetCode/
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
+| [3945-digit-frequency-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
 | ------- |
