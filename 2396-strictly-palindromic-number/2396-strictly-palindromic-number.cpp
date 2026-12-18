@@ -1,36 +1,37 @@
 class Solution {
 public:
     bool isStrictlyPalindromic(int n) {
-        vector<int>ans;
-       
-        for(int i =2 ; i<= n ; i++)
-        {
-             ans.clear();
-            while(n>0)
-            {
-                int digit = n%i;
-                ans.push_back(digit);
-                n =n/i;
+        vector<int> ans;
 
-            }
-            int m =0;
-            int n =ans.size()-1;
-            while(n>m)
+        for(int i = 2; i <= n-2; i++)
+        {
+            ans.clear();
+            int temp = n;
+
+            while(temp > 0)
             {
-                if(ans[m] != ans[n])
+                int digit = temp % i;
+                ans.push_back(digit);
+                temp = temp / i;
+            }
+
+            int m = 0;
+            int right = ans.size()-1;
+
+            while(right > m)
+            {
+                if(ans[m] != ans[right])
                 {
                     return false;
-                    break;
                 }
                 else
                 {
-                    continue;
+                    m++;
+                    right--;
                 }
-            } 
-
-           
+            }
         }
+
         return true;
-        
     }
 };
