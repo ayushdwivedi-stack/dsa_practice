@@ -104,6 +104,7 @@ LeetCode/
 | [1534-count-good-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1534-count-good-triplets) |
 | [1572-matrix-diagonal-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -216,6 +217,7 @@ LeetCode/
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -483,6 +485,7 @@ LeetCode/
 | [0560-subarray-sum-equals-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2256-minimum-average-difference](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2256-minimum-average-difference) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 ## Memoization
