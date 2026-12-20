@@ -140,6 +140,7 @@ LeetCode/
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3895-count-digit-appearances](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
@@ -179,6 +180,7 @@ LeetCode/
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3945-digit-frequency-score) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Binary Search
