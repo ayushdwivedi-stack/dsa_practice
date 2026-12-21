@@ -121,6 +121,7 @@ LeetCode/
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2562-find-the-array-concatenation-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2562-find-the-array-concatenation-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
@@ -322,6 +323,7 @@ LeetCode/
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2475-number-of-unequal-triplets-in-array) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -367,6 +369,7 @@ LeetCode/
 | [0807-max-increase-to-keep-city-skyline](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1572-matrix-diagonal-sum) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Counting
 |  |
 | ------- |
