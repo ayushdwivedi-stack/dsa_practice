@@ -2,10 +2,18 @@ class Solution {
 public:
     vector<vector<int>> sortTheStudents(vector<vector<int>>& score, int k) {
 
-        sort(score.begin(), score.end(),
-        [k](vector<int>& a, vector<int>& b) {
-            return a[k] > b[k];
-        });
+        int m = score.size();
+
+        for(int i = 0; i < m; i++)
+        {
+            for(int j = i + 1; j < m; j++)
+            {
+                if(score[i][k] < score[j][k])
+                {
+                    swap(score[i], score[j]);
+                }
+            }
+        }
 
         return score;
     }
