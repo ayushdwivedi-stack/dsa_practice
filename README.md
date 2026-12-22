@@ -242,6 +242,7 @@ LeetCode/
 | [3340-check-balanced-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3340-check-balanced-string) |
 | [3456-find-special-substring-of-length-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3456-find-special-substring-of-length-k) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3884-first-matching-character-from-both-ends) |
@@ -289,6 +290,7 @@ LeetCode/
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -330,6 +332,7 @@ LeetCode/
 | [2545-sort-the-students-by-their-kth-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -363,6 +366,7 @@ LeetCode/
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2864-maximum-odd-binary-number](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2864-maximum-odd-binary-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -385,6 +389,7 @@ LeetCode/
 | [2351-first-letter-to-appear-twice](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2351-first-letter-to-appear-twice) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
 | ------- |
