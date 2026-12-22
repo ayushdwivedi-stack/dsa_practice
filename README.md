@@ -107,6 +107,7 @@ LeetCode/
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1995-count-special-quadruplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1995-count-special-quadruplets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2057-smallest-index-with-equal-value) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -279,6 +280,7 @@ LeetCode/
 | [0560-subarray-sum-equals-k](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/0575-distribute-candies) |
 | [1122-relative-sort-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1122-relative-sort-array) |
+| [1995-count-special-quadruplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1995-count-special-quadruplets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2248-intersection-of-multiple-arrays) |
@@ -461,6 +463,7 @@ LeetCode/
 |  |
 | ------- |
 | [1534-count-good-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1534-count-good-triplets) |
+| [1995-count-special-quadruplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/1995-count-special-quadruplets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Counting Sort
