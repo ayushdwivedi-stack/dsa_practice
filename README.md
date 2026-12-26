@@ -147,6 +147,7 @@ LeetCode/
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3842-toggle-light-bulbs) |
 | [3895-count-digit-appearances](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
@@ -272,6 +273,7 @@ LeetCode/
 | [2974-minimum-number-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
@@ -304,6 +306,7 @@ LeetCode/
 | [3668-restore-finishing-order](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
@@ -349,6 +352,7 @@ LeetCode/
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/ayushdwivedi-stack/dsa_practice/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
